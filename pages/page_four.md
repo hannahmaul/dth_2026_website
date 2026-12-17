@@ -43,6 +43,10 @@ However, stricter rules could also create new problems. If platforms are require
 
 If we do this, then we must also make sure that the rules are fair and do not prevent legitimate businesses from advertising. The aim should be to make it harder for scammers to reach potential victims without restricting normal online activity.
 
+![Diagram showing the people, organisations and technologies involved in the AI betting scam](../assets/images/20261217_103303.jpg)
+<small>Hand-drawn by Hannah</small>
+The loop shows how money from victims can help scammers advertise again, reach more young men and attract new victims
+
 ### References
 
 Birnhack, M. D., & Mundlak, G. (2025). The Brussels effect(s) and the rise of a privacy profession. *International Data Privacy Law, 15*(2), 138–155. [https://doi.org/10.1093/idpl/ipaf005](https://doi.org/10.1093/idpl/ipaf005)
