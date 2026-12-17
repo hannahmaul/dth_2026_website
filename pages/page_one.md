@@ -11,7 +11,7 @@ The most obvious advantage of open source software is that it is often free. In 
 
 You can also add images from the assets folder:
 
-![The beach at Skagen](./assets/images/skagen.jpg)
+![Volden i frede](./assets/images/20250929_120025.jpg)
 ### 2. Accessibility for more people
 Another advantage is that open source software allows more people to participate and contribute. It becomes more of a shared project, where everyone can get involved, rather than something reserved for companies or people with significant resources. It opens the door for more people and gives them the opportunity to be part of the development process.
 
