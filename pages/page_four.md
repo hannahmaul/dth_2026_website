@@ -43,9 +43,11 @@ However, stricter rules could also create new problems. If platforms are require
 
 If we do this, then we must also make sure that the rules are fair and do not prevent legitimate businesses from advertising. The aim should be to make it harder for scammers to reach potential victims without restricting normal online activity.
 
-![Diagram showing the people, organisations and technologies involved in the AI betting scam](../assets/images/20261217_103303.jpg)
+![AI betting scam diagram](../assets/images/20261217_103303.jpg)
+
+<small>The loop shows how money from victims can help scammers advertise again, reach more young men and attract new victims.</small>
+
 <small>Hand-drawn by Hannah</small>
-The loop shows how money from victims can help scammers advertise again, reach more young men and attract new victims
 
 ### References
 
