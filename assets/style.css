@@ -5,13 +5,13 @@
 
 /* here we set up project specific variables - this way we can keep the style consistent across all pages and elements. You can also create variable names for specific fonts and other elements */
 :root {
-  --white: #ffffff;
-  --black: #000000;
-  --blue: #5899e2;
-  --light-blue: #d6eaff;
+  --white: #121212;
+  --black: #f5f5f5;
+  --blue: #82b4ff;
+  --light-blue: #252b36;
   --green: #9de38c;
   --purple: #ceaeea;
-  --red: #f22c43;
+  --red: #ff6577;
   --yellow: #fddd0d;
   --projectFont: Calibri, Calibri, sans-serif;
 }
@@ -229,3 +229,15 @@ main img {
 }
 
 #page_two h2 { color: var(--red); }
+body {
+  background-color: #121212;
+  color: #f5f5f5;
+}
+
+.carouselArt::after {
+  background: linear-gradient(to bottom, transparent, #121212);
+}
+
+footer {
+  background-color: #252b36;
+}
